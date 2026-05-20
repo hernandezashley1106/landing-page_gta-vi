@@ -1,0 +1,74 @@
+.logo-vi {
+  width: 2.75rem;
+  height: 2.75rem;
+  color: #ffffff;
+  cursor: pointer;
+  transition: color 0.5s ease;
+  display: block;
+  flex-shrink: 0;
+}
+
+.logo-vi:hover {
+  color: #fef9c3;
+}
+
+#hero-play-button-wrap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  z-index: 15;
+}
+
+#hero-play-button {
+  width: 8rem;
+  height: 8rem;
+  color: #ffffff;
+  display: block;
+  border-radius: 50%;
+  -webkit-backdrop-filter: blur(24px);
+          backdrop-filter: blur(24px);
+  transition: transform 0.5s ease;
+  margin-top: 2.5rem;
+  filter: drop-shadow(0 4px 24px rgba(0, 0, 0, 0.5));
+}
+
+#hero-play-button-wrap:hover #hero-play-button {
+  transform: scale(1.1);
+}
+
+.logo-cutted {
+  width: 9.5rem;
+  color: #ffffff;
+  display: block;
+  filter:
+    drop-shadow(0 0 2px rgba(255, 255, 255, 0.5))
+    drop-shadow(0 0 8px #000000);
+}
+
+.hero-trailer-label {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+  white-space: nowrap;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1.125rem;
+  color: #ffffff;
+  text-shadow:
+    0 0 2px rgba(255, 255, 255, 0.5),
+    0 0 8px #000000;
+}
+
+.keep-scrolling-icon {
+  color: #f9a8d4;
+  width: 34px;
+  height: 14px;
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 4px 12px rgba(249, 168, 212, 0.6));
+}

@@ -1,0 +1,9 @@
+:root {
+  --pink:   #ff6ec7;
+  --cyan:   #00d4ff;
+  --orange: #ff9f1c;
+  --purple: #b44fff;
+  --text:   #f0e6ff;
+  --muted:  #8a82a8;
+  --tf:     .2s ease;
+}

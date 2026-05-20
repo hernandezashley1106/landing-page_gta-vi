@@ -1,0 +1,19 @@
+@keyframes bounce-pulse {
+  0%   { transform: translateY(0) scale(0.8); opacity: 0.8; }
+  50%  { transform: translateY(-5px) scale(1); opacity: 1; }
+  100% { transform: translateY(0) scale(0.8); opacity: 0.8; }
+}
+
+@keyframes hero-entrance {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes logo-glow {
+  0%, 100% { filter: drop-shadow(0 0 4px rgba(255, 220, 100, 0)); }
+  50%       { filter: drop-shadow(0 0 10px rgba(255, 220, 100, 0.35)); }
+}
+
+.anim-bounce-pulse  { animation: bounce-pulse 2s ease-in-out infinite; }
+.anim-hero-entrance { animation: hero-entrance 1s ease-out both; }
+.anim-logo-glow     { animation: logo-glow 3s ease-in-out infinite; }

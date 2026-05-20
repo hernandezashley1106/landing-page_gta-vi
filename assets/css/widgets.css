@@ -1,0 +1,591 @@
+.scroll-spacer { height: 100vh; }
+
+#sec-1 {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none !important;
+  transform: translateY(8%);
+}
+
+#sec-2 {
+  position: fixed;
+  inset: 0;
+  z-index: 11;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none !important;
+}
+
+#sec-3 {
+  position: fixed;
+  inset: 0;
+  z-index: 12;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none !important;
+}
+
+#sec-4 {
+  position: fixed;
+  inset: 0;
+  z-index: 13;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none !important;
+}
+
+#sec-5 {
+  position: fixed;
+  inset: 0;
+  z-index: 14;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  background: transparent;
+}
+
+.date__bg {
+  position: flex;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 55%, rgba(180,79,255,.12) 0%, transparent 70%), #050508;
+}
+
+.date__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  text-align: center;
+  padding: 2rem;
+}
+
+.date__title {
+  font-family: 'Bebas Neue', 'GTA', sans-serif;
+  font-size: clamp(3rem,9vw,9rem);
+  letter-spacing: .06em;
+  line-height: .9;
+  margin: 0;
+  background: linear-gradient(135deg, #fff 0%, var(--pink) 50%, var(--orange) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.date__year {
+  font-family: 'Bebas Neue', 'GTA', sans-serif;
+  font-size: clamp(3rem,9vw,9rem);
+  letter-spacing: .06em;
+  line-height: .9;
+  margin: 0;
+  background: linear-gradient(135deg, var(--orange) 0%, var(--pink) 50%, var(--purple) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.date__platforms {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(20px);
+  gap: 1.5rem;
+  margin-top: .5rem;
+  filter: brightness(0) invert(1);
+}
+
+.date__logo {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+  opacity: .9;
+  filter: brightness(0) invert(1);
+}
+
+.date__sep {
+  font-size: 1.6rem;
+  color: rgba(255,255,255,.25);
+}
+
+.vicecity__bg { position: absolute; inset: 0; z-index: 0; }
+
+.vicecity__img {
+  position: absolute;
+  inset: 0;
+  background-image: url('../../images/vice-city.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(.6) saturate(1.2);
+}
+
+.vicecity__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,.3) 0%, rgba(0,0,0,.7) 100%);
+}
+
+.vicecity__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.vicecity__title {
+  font-family: 'Bebas Neue', 'GTA', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 6rem);
+  letter-spacing: .04em;
+  line-height: 1;
+  margin: 0;
+  max-width: 700px;
+  background: linear-gradient(135deg, #ffffff 0%, var(--pink) 50%, var(--orange) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.vicecity__desc {
+  font-family: 'Bebas Neue', 'GTA', sans-serif;
+  font-size: clamp(1rem, 1.5vw, 2rem);
+  letter-spacing: .04em;
+  line-height: 1;
+  margin: 0;
+  max-width: 900px;
+  background: linear-gradient(135deg, #ffffff 0%, var(--pink) 50%, var(--orange) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.jason__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(
+      ellipse 140% 110% at 50% 38%,
+      rgba(98,34,160,.20) 0%,
+      rgba(80,28,135,.15) 22%,
+      rgba(55,18,95,.10) 42%,
+      rgba(25,10,45,.06) 62%,
+      rgba(10,5,20,.02) 78%,
+      transparent 100%
+    ),
+    linear-gradient(to bottom, #09070d 0%, #050508 45%, #020204 100%);
+}
+
+.jason__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center right;
+  background: transparent;
+  will-change: contents;
+}
+
+.jason__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right,  rgba(0,0,0,.97) 0%, rgba(0,0,0,.80) 28%, rgba(0,0,0,.05) 58%, transparent 72%),
+    linear-gradient(to left,   rgba(2,2,4,.98) 0%, rgba(2,2,4,.80) 6%,  transparent 18%),
+    linear-gradient(to bottom, rgba(0,0,0,.55) 0%, transparent 18%, transparent 80%, rgba(0,0,0,.70) 100%);
+}
+
+.jason__content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 6rem 5vw;
+}
+
+.jason__info {
+  max-width: min(360px, 32vw);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.jason__name {
+  font-family: 'Bebas Neue', 'GTA', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 5.5rem);
+  letter-spacing: .06em;
+  line-height: .95;
+  margin: 0;
+  word-break: keep-all;
+  overflow-wrap: normal;
+  hyphens: none;
+  background: linear-gradient(135deg, #fff 0%, var(--pink) 5%, var(--orange) 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.jason__bio {
+  font-family: 'Bebas Neue', 'GTA', sans-serif;
+  font-size: clamp(.80rem, 1vw, 1.4rem);
+  letter-spacing: .04em;
+  line-height: 1.4;
+  margin: 0;
+  background: linear-gradient(135deg, #fff 0%, var(--pink) 5%, var(--orange) 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.legal__bg {
+  position: absolute;
+  inset: -35%;
+  z-index: 0;
+  filter: blur(10px);
+  background:
+    radial-gradient(
+      ellipse 140% 110% at 50% 38%,
+      rgba(98,34,160,.30) 0%,
+      rgba(80,28,135,.22) 22%,
+      rgba(55,18,95,.14) 42%,
+      rgba(25,10,45,.08) 62%,
+      rgba(10,5,20,.03) 78%,
+      transparent 100%
+    ),
+    linear-gradient(to bottom, #09070d 0%, #050508 45%, #020204 100%);
+}
+
+.legal__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  overflow: hidden;
+  text-align: center;
+}
+
+.legal__hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(50px);
+  gap: .3rem;
+  position: relative;
+  z-index: 3;
+  transition: transform .6s ease;
+}
+
+.legal__title {
+  font-family: 'Bebas Neue', 'GTA', sans-serif;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  letter-spacing: .06em;
+  line-height: .88;
+  transform: translateY(5px);
+  margin: 0;
+  text-align: center;
+  background: linear-gradient(180deg, #ffffff 0%, var(--pink) 50%, var(--orange) 90%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.wishlist__content {
+  position: relative;
+  z-index: 2;
+  transform: translateY(300px);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.wishlist__subtitle {
+  font-family: 'Helvetica Neue', sans-serif;
+  transform: translateY(8px);
+  font-size: clamp(1.5rem, 2.5vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: #fff;
+  margin: 0 0 2rem;
+}
+
+.wishlist__platforms {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.wishlist__badge {
+  width: 120px;
+  height: 65px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2A2A30;
+  border: 1px solid rgba(255,255,255,.10);
+  transition: .3s ease;
+}
+
+.wishlist__badge img {
+  width: 86px;
+  height: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.wishlist__newsletter {
+  width: min(1100px, 94%);
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 999px;
+  background: rgba(255,255,255,.03);
+  padding: 1.4rem 2rem;
+  margin-bottom: 3rem;
+}
+
+.wishlist__newsletter-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.wishlist__newsletter-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: .06em;
+  color: #fff;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.wishlist__newsletter-text {
+  flex: 1;
+  font-size: .92rem;
+  line-height: 1.45;
+  text-align: left;
+  max-width: 860px;
+}
+
+.wishlist__rlogo {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.wishlist__legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.wishlist__legal span {
+  font-size: .85rem;
+  color: rgba(255,255,255,.45);
+  cursor: pointer;
+  transition: opacity .3s ease;
+}
+
+.wishlist__legal span:hover { opacity: 1; }
+
+.wishlist__foot {
+  font-size: .8rem;
+  color: rgba(255,255,255,.35);
+  margin: 0;
+}
+
+.pegi-warning {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  margin-top: .5rem;
+}
+
+.pegi-warning__inner {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.pegi-warning__badge img {
+  width: 72px;
+  height: auto;
+  display: block;
+}
+
+.pegi-warning__text {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  text-align: left;
+}
+
+.pegi-warning__title {
+  margin: 0;
+  font-size: .95rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #fff;
+}
+
+.pegi-warning__desc {
+  margin: 0;
+  font-size: .9rem;
+  line-height: 1.4;
+  color: rgba(255,255,255,.72);
+}
+
+.logo-vi-bg {
+  position: fixed;
+  top: 25%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(150px, 18vw, 280px);
+  z-index: 9999;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.logo2-vi-bg {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(150px, 18vw, 280px);
+  z-index: 9999;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.menu-toggle {
+  background: transparent;
+  border: none;
+  outline: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 0;
+  transition: transform .3s ease;
+}
+
+.menu-toggle:hover { transform: scale(1.05); }
+
+.menu-toggle span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .vicecity__content,
+  .jason__content { padding: 5rem 1.5rem 2rem; }
+
+  .wishlist__newsletter { border-radius: 24px; }
+
+  .wishlist__newsletter-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .wishlist__newsletter-text { text-align: center; }
+
+  .pegi-warning__inner {
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .pegi-warning__badge img { width: 58px; }
+
+  .pegi-warning__text { flex: 1; min-width: 0; }
+
+  .pegi-warning__title { font-size: .82rem; }
+  .pegi-warning__desc  { font-size: .76rem; }
+}
+
+#sec-3b {
+  position: fixed;
+  inset: 0;
+  z-index: 12;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none !important;
+}
+
+#sec-3c {
+  position: fixed;
+  inset: 0;
+  z-index: 13;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none !important;
+}
+
+#sec-3d {
+  position: fixed;
+  inset: 0;
+  z-index: 12;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none !important;
+}
+
+#sec-3e {
+  position: fixed;
+  inset: 0;
+  z-index: 12;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none !important;
+}
